@@ -13,6 +13,7 @@ public class CalculoRadio{
         areacir = PI * (radio*radio);
 
         System.out.println("El area de tu círculo es " + areacir);
+        System.out.println("Pasa un buen día");
     }
     
 }
