@@ -6,12 +6,13 @@ public class CalculoRadio{
 
         double areacir; 
         double PI = 3.1416;
-        System.out.println("Introduce el radio del ciruculo:");
+        System.out.println("Vamos a calcular el area de un Círculo");
+        System.out.println("Introduce el radio del círuculo:");
         double radio = Scanner.nextDouble();
 
         areacir = PI * (radio*radio);
 
-        System.out.println("El area de tu circulo es " + areacir);
+        System.out.println("El area de tu círculo es " + areacir);
     }
     
 }
