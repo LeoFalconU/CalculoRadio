@@ -24,9 +24,9 @@ public class CalcIVA{
         resf = res1 + res2 + res3;
 
         System.out.println("El costo final de tus productos es: ");
-        System.out.println("$"res1);
-        System.out.println("$"res2);
-        System.out.println("$"res3);
+        System.out.println("$" + res1);
+        System.out.println("$" + res2);
+        System.out.println("$" + res3);
         System.out.println("Tu total es de $" + resf);
 
 }
