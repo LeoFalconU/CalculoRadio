@@ -10,7 +10,8 @@ public class CalcIVA{
     double res3;
     double resf;
 
-        System.out.println("vamos a calcular el costo final de tres productos");
+        System.out.println("Buen día");
+        System.out.println("Vamos a calcular el costo final de tus tres productos");
         System.out.println("Ingresa el costo del primer producto");
         double prod1 = Scanner.nextDouble();
         System.out.println("Ingresa el costo del segundo producto");
@@ -28,6 +29,7 @@ public class CalcIVA{
         System.out.println("$" + res2);
         System.out.println("$" + res3);
         System.out.println("Tu total es de $" + resf);
+        System.out.println("Gracias por usar este sistema");
 
 }
 
